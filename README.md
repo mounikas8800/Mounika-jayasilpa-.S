@@ -9,9 +9,9 @@
 - 🎯 Preparing for MNC placement opportunities
 
 <hr>    
- 🎯 My Goals
-- 🚀 Become a Skilled Data Analyst
-- 📚 Improve My Technical Skills
-- 💡 Build Real-World Projects
-    
-  
+<h3>🎯 My Goals</h3>
+<ul>
+  <li> Become a Skilled Data Analyst</li>
+  <li> Improve My Technical Skills</li>
+  <li> Build Real-World Projects</li>
+</ul>
