@@ -22,7 +22,8 @@
   📧 <b>Email:</b> <a href="mmounikas8800@gmail.com">mounikas8800@gmail.com</a><br>
   💼 <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/" target="_blank">LinkedIn Profile</a><br>
 </p>
-# 💻 Tech Stack:
+<hr>
+ 💻 Tech Stack:
 
 <p align="left">
 <img src="https://img.shields.io/badge/PYTHON-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
