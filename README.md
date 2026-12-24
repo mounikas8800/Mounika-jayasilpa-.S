@@ -15,3 +15,9 @@
   <li> Improve My Technical Skills</li>
   <li> Build Real-World Projects</li>
 </ul>
+<h3>🤝 Connect With Me</h3>
+
+<p>
+  📧 <b>Email:</b> <a href="mmounikas8800@gmail.com">mounikas8800@gmail.com</a><br>
+  💼 <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/" target="_blank">LinkedIn Profile</a><br>
+</p>
