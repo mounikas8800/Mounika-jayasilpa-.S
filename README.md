@@ -61,9 +61,6 @@
 </p>
 
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mounikas8800&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
 
 
  📊 IT Job Market Analytics
