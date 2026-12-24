@@ -1,1 +1,9 @@
-<h1 align="center">Hi 👋, I'm Mounika jayasilpa S</h1> <h3 align="center"> 🌐 Full Stack Web Developer | Passionate Problem Solver | Building Modern Web Experiences </h3> <p align="center"> <img  </p> 🚀 About Me- 💻 I'm a **Full Stack Web Developer** passionate about creating responsive and user-friendly web applications.- 🚀 I enjoy turning ideas into real-world projects.- 🌱 Currently learning **Next.js, TypeScript, and Cloud Technologies**.- 🤝 Open to collaborating on exciting web development and opensource projects.- 📚 Always exploring modern technologies and best development practices.- ⚡ Fun Fact: **I love solving coding challenges and building useful applications.**--## 🌐 Connect With Me
+<h1 align="center">Hi 👋, I'm Mounika jayasilpa S</h1> <h3 align="center"> 🌐 Full Stack Web Developer | Passionate Problem Solver | Building Modern Web Experiences </h3> <p align="center"> <img  </p> 🚀 About Me- 🚀 Currently Working On
+
+Learning Data Analytics and Python
+
+Improving my problem-solving and logical thinking skills
+
+Building projects using Python, Pandas, and NumPy
+
+Preparing for MNC placement opportunities🌐 Connect With Me
