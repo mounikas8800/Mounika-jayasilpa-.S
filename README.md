@@ -3,9 +3,10 @@
   ✨ About me
     
  🚀 Currently Working On
--Learning Data Analytics and Python
--Improving my problem-solving and logical thinking skills
--Building projects using Python, Pandas, and NumPy
+- 📊 Learning Data Analytics and Python
+- 🧠 Improving my problem-solving and logical thinking skills
+- 💻 Building projects using Python, Pandas, and NumPy
+- 🎯 Preparing for MNC placement opportunities
 
 <hr>    
     
