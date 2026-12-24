@@ -51,3 +51,31 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mounikas8800&theme=tokyonight&hide_border=true" />
 </p>
+
+<h2>🏆 GitHub Trophies</h2>
+
+<h2>✍️ Random Dev Quote</h2>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</p>
+
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mounikas8800&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+<h2>📂 Featured Projects</h2>
+
+<p>
+  <a href="https://github.com/mounikas8800/IT-Job-Market-Analytics">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mounikas8800&repo=IT-Job-Market-Analytics&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
+<h2>👀 Profile Visitors</h2>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mounikas8800&label=Profile%20Views&color=blue&style=for-the-badge" />
+</p>
+
+
