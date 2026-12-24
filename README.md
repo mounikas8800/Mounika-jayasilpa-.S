@@ -64,18 +64,12 @@
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=mounikas8800&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
-
-<h2>📂 Featured Projects</h2>
-
-<p>
-  <a href="https://github.com/mounikas8800/IT-Job-Market-Analytics">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mounikas8800&repo=IT-Job-Market-Analytics&theme=tokyonight&hide_border=true" />
-  </a>
+v.com/ghpvc/?username=mounikas8800&label=Profile%20Views&color=blue&style=for-the-badge" />
 </p>
-<h2>👀 Profile Visitors</h2>
+ 📊 IT Job Market Analytics
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mounikas8800&label=Profile%20Views&color=blue&style=for-the-badge" />
-</p>
+An interactive data analytics platform that explores IT job trends, salary distributions, in-demand skills, and employment opportunities across India.
+
+🛠️ Tech Stack:** React.js • Python • FastAPI • MySQL • Pandas • Scikit-learn • HTML • CSS
 
 
