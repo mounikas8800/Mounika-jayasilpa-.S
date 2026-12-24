@@ -11,11 +11,7 @@
 <hr>    
  🎯 My Goals
 - 🚀 Become a Skilled Data Analyst
-
-- 💼 Get Placed in an MNC
-- 
 - 📚 Improve My Technical Skills
-- 
 - 💡 Build Real-World Projects
     
   
