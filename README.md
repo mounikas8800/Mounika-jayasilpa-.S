@@ -64,12 +64,22 @@
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=mounikas8800&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
-v.com/ghpvc/?username=mounikas8800&label=Profile%20Views&color=blue&style=for-the-badge" />
-</p>
+
+
  📊 IT Job Market Analytics
 
 An interactive data analytics platform that explores IT job trends, salary distributions, in-demand skills, and employment opportunities across India.
 
 🛠️ Tech Stack:** React.js • Python • FastAPI • MySQL • Pandas • Scikit-learn • HTML • CSS
+ 📉 Customer Churn Prediction & Retention Analytics
+
+An interactive machine learning and data analytics project that analyzes customer behavior, predicts customer churn, identifies key factors influencing customer retention, and helps businesses improve customer loyalty.
+
+🛠️ Tech Stack:** Python • Pandas • NumPy • Matplotlib • Seaborn • Scikit-learn • SQL • Power BI
+<h2>📈 Contribution Activity</h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mounikas8800&theme=tokyo-night&hide_border=true" width="100%" />
+</p>
 
 
