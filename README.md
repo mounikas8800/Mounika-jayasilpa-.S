@@ -15,9 +15,23 @@
   <li> Improve My Technical Skills</li>
   <li> Build Real-World Projects</li>
 </ul>
+<hr>
 <h3>🤝 Connect With Me</h3>
 
 <p>
   📧 <b>Email:</b> <a href="mmounikas8800@gmail.com">mounikas8800@gmail.com</a><br>
   💼 <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/" target="_blank">LinkedIn Profile</a><br>
+</p>
+<h3>🛠️ Tech Stack</h3>
+
+<p>
+  🐍 Python <br>
+  📊 Microsoft Excel <br>
+  🐼 Pandas <br>
+  🔢 NumPy <br>
+  🗄️ SQL <br>
+  📈 Power BI <br>
+  💻 HTML & CSS <br>
+  ⚡ JavaScript <br>
+  🧰 Git & GitHub
 </p>
