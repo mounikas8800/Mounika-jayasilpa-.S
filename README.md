@@ -24,14 +24,16 @@
 </p>
 <h3>🛠️ Tech Stack</h3>
 
+### 🛠️ Tech Stack
+
 <p>
-  🐍 Python <br>
-  📊 Microsoft Excel <br>
-  🐼 Pandas <br>
-  🔢 NumPy <br>
-  🗄️ SQL <br>
-  📈 Power BI <br>
-  💻 HTML & CSS <br>
-  ⚡ JavaScript <br>
-  🧰 Git & GitHub
+  <span>🐍 Python</span> &nbsp;&nbsp;
+  <span>📊 Microsoft Excel</span> &nbsp;&nbsp;
+  <span>🐼 Pandas</span> &nbsp;&nbsp;
+  <span>🔢 NumPy</span> &nbsp;&nbsp;
+  <span>🗄️ SQL</span> &nbsp;&nbsp;
+  <span>📈 Power BI</span> &nbsp;&nbsp;
+  <span>💻 HTML & CSS</span> &nbsp;&nbsp;
+  <span>⚡ JavaScript</span> &nbsp;&nbsp;
+  <span>🧰 Git & GitHub</span>
 </p>
