@@ -73,7 +73,45 @@ An interactive data analytics platform that explores IT job trends, salary distr
 An interactive machine learning and data analytics project that analyzes customer behavior, predicts customer churn, identifies key factors influencing customer retention, and helps businesses improve customer loyalty.
 
 🛠️ Tech Stack:** Python • Pandas • NumPy • Matplotlib • Seaborn • Scikit-learn • SQL • Power BI
-<h2>📈 Contribution Activity</h2>
+
+<h2>🔥 Popular Repositories</h2>
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>📊 IT Job Market Analytics</h3>
+      <p>Analyzing IT job trends, salary insights, and in-demand skills.</p>
+      <a href="https://github.com/mounikas8800/IT-Job-Market-Analytics">
+        View Repository →
+      </a>
+    </td>
+    <td width="50%">
+      <h3>💻 Portfolio Website</h3>
+      <p>My personal portfolio showcasing my skills and projects.</p>
+      <a href="https://github.com/mounikas8800/portfolio-website">
+        View Repository →
+      </a>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%">
+      <h3>🐍 Python Projects</h3>
+      <p>Python programming and data analytics practice projects.</p>
+      <a href="YOUR_PYTHON_REPOSITORY_LINK">
+        View Repository →
+      </a>
+    </td>
+    <td width="50%">
+      <h3>📈 Excel Dashboard</h3>
+      <p>Data analysis and interactive dashboard projects using Excel.</p>
+      <a href="YOUR_EXCEL_REPOSITORY_LINK">
+        View Repository →
+      </a>
+    </td>
+  </tr>
+</table>
+
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mounikas8800&theme=tokyo-night&hide_border=true" width="100%" />
