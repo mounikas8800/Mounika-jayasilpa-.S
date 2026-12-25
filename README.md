@@ -113,14 +113,26 @@ An interactive machine learning and data analytics project that analyzes custome
 </table>
 
 
-<h2 align="center">📈 GitHub Contribution Graph</h2>
+<h2 align="center">📊 GitHub Contributions</h2>
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=mounikas8800&theme=react-dark&hide_border=true&area=true"
+    src="https://ghchart.rshah.org/2F80ED/mounikas8800"
+    alt="GitHub Contribution Calendar"
     width="100%"
-    alt="GitHub Contribution Graph"
   />
+</p>
+
+<h2 align="center">📈 Contribution Activity</h2>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=mounikas8800&theme=github-compact&hide_border=true"
+    width="100%"
+    alt="Contribution Activity Graph"
+  />
+</p>
+
 </p>
 
 
