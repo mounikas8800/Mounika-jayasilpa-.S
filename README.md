@@ -126,12 +126,7 @@ An interactive machine learning and data analytics project that analyzes custome
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=mounikas8800&theme=github-compact&hide_border=true"
-    width="100%"
-    alt="Contribution Activity Graph"
-  />
-</p>
+ 
 
 </p>
 
